@@ -217,6 +217,12 @@
       },
       "url": "https://packages.unity.com"
     },
+    "uk.lunalabs.luna": {
+      "version": "file:../../../../../../Downloads/6.3.0Playworks2023Compatible/Luna Playworks 6.3.0/scripts",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {}
+    },
     "com.unity.modules.ai": {
       "version": "1.0.0",
       "depth": 0,

@@ -1,0 +1,76 @@
+{
+  "ignores": [
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs",
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs",
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs",
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs",
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
+    "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
+  ],
+  "groups": [
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/CharacterManager.cs",
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/VideoManager.cs",
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/Essentials/IterationManager.cs",
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/HandHelper.cs",
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/Essentials/AudioManager.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/Essentials/OrientationManager.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/Essentials/SpriteOrientation.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameManager.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameObject Animations/ConfettiFall.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameObject Animations/FadeBool.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameObject Animations/Pulse.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameObject Animations/SparkleBurst.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/_Scripts/GameObject Animations/StarSparkle.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Documents/GitHub/DBSquadra/2025.10.20-Dragon-Ball-GS-Action-Clips/DBSquadraActionClips/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUtils.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Downloads/6.3.0Playworks2023Compatible/Luna Playworks 6.3.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Downloads/6.3.0Playworks2023Compatible/Luna Playworks 6.3.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "C:/Users/L.Hans Francis/Downloads/6.3.0Playworks2023Compatible/Luna Playworks 6.3.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}
